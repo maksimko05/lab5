@@ -85,4 +85,11 @@ public:
     ~SuperPhone();
 };
 
+class AlmostSuperPhone : public Samsung, public Iphone {
+public: 
+    AlmostSuperPhone(int number, vector<string> baseApps);
+    void call(const string name) override;
+    ~AlmostSuperPhone();
+};
+
 #endif

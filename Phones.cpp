@@ -192,3 +192,15 @@ SuperPhone::SuperPhone(int number, vector<string> baseApps)
 void SuperPhone::call(const string name) {
     cout << "Calling to " << name << " with Ultimate SuperPhone" << endl;
 }
+
+AlmostSuperPhone::AlmostSuperPhone(int number, vector<string> baseApps)
+    : OldNokia(number), NewNokia(number), Smartphone(number, baseApps), 
+      Samsung(number, baseApps), Iphone(number, baseApps) {};
+
+void AlmostSuperPhone::call(const string name) {
+    cout << "Calling to " << name << " with Almost SuperPhone" << endl;
+}
+
+AlmostSuperPhone::~AlmostSuperPhone() {
+    cout << "  [~] AlmostSuperPhone deleted" << endl;
+}
